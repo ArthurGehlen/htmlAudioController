@@ -1,5 +1,4 @@
 import {
-  recommended_by_display,
   music_name_display,
   composer_display,
   music_album_cover,
@@ -13,7 +12,6 @@ document.addEventListener("DOMContentLoaded", () => {
   if (last_playlist_selected === "none") {
     music_album_cover.style.display = "none";
 
-    recommended_by_display.style.display = "none";
     music_name_display.textContent = "Nenhuma playlist selecionada :(";
     composer_display.textContent = "Compositor não encontrado :(";
     advice.style.display = "block";

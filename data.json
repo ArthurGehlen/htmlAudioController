@@ -1,44 +1,38 @@
 {
   "music1": {
     "id": 1,
-    "name": "",
-    "composer": "",
-    "audio_path": "",
-    "img_path": ""
+    "name": "Gimme that Groove!",
+    "composer": "Michael Ramir C",
+    "audio_path": "assets/music/music1.mp3"
   },
   "music2": {
     "id": 2,
-    "name": "",
-    "composer": "",
-    "audio_path": "",
-    "img_path": ""
+    "name": "One More Dance",
+    "composer": "Arulo",
+    "audio_path": "assets/music/music2.mp3"
   },
   "music3": {
     "id": 3,
-    "name": "",
-    "composer": "",
-    "audio_path": "",
-    "img_path": ""
+    "name": "Beautiful Dream",
+    "composer": "Diego Nava",
+    "audio_path": "assets/music/music3.mp3"
   },
   "music4": {
     "id": 4,
-    "name": "",
-    "composer": "",
-    "audio_path": "",
-    "img_path": ""
+    "name": "Epic Games",
+    "composer": "Ahjay Stelino",
+    "audio_path": "assets/music/music4.mp3"
   },
   "music5": {
     "id": 5,
-    "name": "",
-    "composer": "",
-    "audio_path": "",
-    "img_path": ""
+    "name": "Latin Lovers",
+    "composer": "Ahjay Stelino",
+    "audio_path": "assets/music/music5.mp3"
   },
   "music6": {
     "id": 6,
-    "name": "",
-    "composer": "",
-    "audio_path": "",
-    "img_path": ""
+    "name": "Upbeat Jazz",
+    "composer": "Francisco Alvear",
+    "audio_path": "assets/music/music6.mp3"
   }
 }

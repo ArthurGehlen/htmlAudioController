@@ -14,7 +14,6 @@ import {
   music_album_cover,
   music_id_display,
   music_name_display,
-  recommended_by_display,
   play_btn,
   progress_bar,
   progress_bar_wrapper,
@@ -80,9 +79,11 @@ function load_music(music_obj) {
   composer_display.textContent = music_obj.composer;
   default_icon.style.display = "none";
   music_album_cover.style.display = "block";
-  music_album_cover.src = music_obj.img_path;
+  music_album_cover.src =
+    "assets/images/abstract.jpeg" || "https://placehold.co/200";
+  // por hora manter apenas uma imagem como padrão para todas as músicas
+  // eventualmente pode-se adicionar outras imagens para representar cada estilo de música
   MUSIC_AUDIO.src = music_obj.audio_path;
-  recommended_by_display.textContent = `Recomendado por: ${music_obj.recommended_by}`;
 }
 
 function deselect_playlist() {
@@ -92,7 +93,6 @@ function deselect_playlist() {
   music_id_display.textContent = "0";
   music_name_display.textContent = "Nenhuma playlist selecionada :(";
   composer_display.textContent = "Compositor não encontrado :(";
-  recommended_by_display.style.display = "none";
   music_album_cover.style.display = "none";
   default_icon.style.display = "block";
 

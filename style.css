@@ -129,17 +129,6 @@ img {
   font-weight: bold;
 }
 
-#recommended_by_display {
-  height: var(--btn_size);
-  width: fit-content;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  border-radius: var(--radius_md);
-  padding: 0.4rem 1rem;
-  background-color: var(--color_badge);
-}
-
 /* ── Progress bar ─────────────────────────────────────────── */
 
 .music_controller_wrapper {
